@@ -1,4 +1,3 @@
-
 struct RollbackUF {
     // 5
     vi e; vector<pii> st;
