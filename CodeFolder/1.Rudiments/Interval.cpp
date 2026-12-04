@@ -6,7 +6,7 @@ int intersect(int l1, int r1, int l2, int r2){
 }
 
 // intersection range
-pair<int, int> intersect(int l1, int r1, int l2, int r2){
+pair<int, int> intersect_range(int l1, int r1, int l2, int r2){
     int low = max(l1, l2);
     int high = min(r1, r2);
 
@@ -25,7 +25,7 @@ int unite(int l1, int r1, int l2, int r2){
 }
 
 // union range
-pair<int, int> unite(int l1, int r1, int l2, int r2){
+pair<int, int> unite_range(int l1, int r1, int l2, int r2){
     int low = min(l1, l2); 
     int high = max(r1, r2);
 
