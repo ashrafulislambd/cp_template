@@ -1,12 +1,3 @@
-#include <bits/stdc++.h>
-
-using namespace std;
-#define int long long
-#define inf 2000000000000000000
-#define pii pair<int, int>
-//#define mod 998244353
-#define mod 1000000007
-
 vector<pair<int, int>> adj[100005];
 vector<int> min_cost(100005, inf), paths(100005, 0);
 vector<int> min_step(100005, inf), max_step(100005, 0);

@@ -17,7 +17,7 @@ bool check(vector<int> &v, map<int, int> &m){
         while(num > 1){
             int x = next_prime[num];
 
-            if(m[x] > 0)
+            if(m.count(x))
                 return true;
 
             m[x]++;

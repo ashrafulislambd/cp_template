@@ -1,7 +1,3 @@
-#include <bits/stdc++.h>
- 
-using namespace std;
-
 vector<int> adj[200005];
 vector<int> taken(200005, 0), not_taken(200005, 0);
 

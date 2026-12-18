@@ -1,12 +1,3 @@
-#include <bits/stdc++.h>
- 
-using namespace std;
-#define int long long
-#define inf 2000000000000000000
-#define pii pair<int, int>
-//#define mod 998244353
-#define mod 1000000007
- 
 int succ[200005], ans[200005], vis[200005];
 vector<pii> query[200005];
 vector<int> rev_adj[200005], dist(200005, -inf);
@@ -78,18 +69,4 @@ void solve(int tc){
     
     for(int i=0; i<m; i++)
         cout<<ans[i]<<"\n";
-}
- 
-signed main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL); cout.tie(NULL);
- 
-    int tests = 1;
-    //cin>>tests; 
- 
-    for(int tc = 1; tc <= tests; tc++){
-        solve(tc);
-    }
- 
-    return 0;   
 }

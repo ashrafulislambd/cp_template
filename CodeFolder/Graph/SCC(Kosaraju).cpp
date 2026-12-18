@@ -1,11 +1,3 @@
-#include <bits/stdc++.h>
- 
-using namespace std;
-#define int long long
-#define inf 2000000000000000000
-#define mod 998244353
-//#define mod 1000000007
- 
 vector<vector<int>> adj, adj1, components;
 vector<int> DFS_Stack, t_in;
 int ssc_count = 0, timer = 0;
